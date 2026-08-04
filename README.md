@@ -14,94 +14,42 @@
 
 </div>
 
-<br/>
+---
 
-```typescript
-type Developer = {
-  name: string;
-  role: string;
-  location: string;
-  stack: Record<string, string[]>;
-  architectureFocus: string[];
-  currentSuperpowers: string[];
-};
+## 🤖 AI & Workflow Engineering (Core Specialty)
 
-const cristhian: Developer = {
-  name: "Cristhian Mantilla",
-  role: "Full Stack Engineer & AI Workflow Orchestrator",
-  location: "Trujillo, Peru 🇵🇪",
-  stack: {
-    frontend: ["React 19", "Next.js", "Astro", "TypeScript", "Tailwind CSS v4"],
-    backend: ["Node.js", "Go (Golang)", "PHP", "Microservices"],
-    databases: ["PostgreSQL", "Supabase", "Firebase"],
-    devops: ["Debian Linux 🐧", "Nginx", "Docker", "SSH", "Vercel"]
-  },
-  architectureFocus: [
-    "Software Architecture & Solution Design",
-    "API & Microservices Orchestration",
-    "UX/UI Micro-interactions & Performance Optimization"
-  ],
-  currentSuperpowers: [
-    "AI-Augmented Software Development (LLM / MCP)",
-    "Identity & KYC Systems Integration (Didit API)",
-    "Android 15 Memory Page Alignment (16KB NDK v27)"
-  ]
-};
-```
+<div align="center">
+
+![Model Context Protocol](https://img.shields.io/badge/MCP_Protocol-4B0082?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+![AI Agents](https://img.shields.io/badge/Agentic_AI_%26_Agents-7400B8?style=for-the-badge&logo=probot&logoColor=white)
+![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-008080?style=for-the-badge&logo=database&logoColor=white)
+![LLMs & Prompt Eng](https://img.shields.io/badge/LLM_Orchestration-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![API Integration](https://img.shields.io/badge/API_Integration-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</div>
 
 ---
 
 ## 🛠️ Tech Stack & Digital Toolkit
 
-<details open>
-<summary><b>🎨 Frontend & UI Engineering</b></summary>
-<br/>
-
+### 🎨 **Frontend & UI**
 ![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-</details>
-
-<details open>
-<summary><b>⚙️ Backend, APIs & Databases</b></summary>
-<br/>
-
+### ⚙️ **Backend & Databases**
 ![Go](https://img.shields.io/badge/Go_(Golang)-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 
-</details>
-
-<details open>
-<summary><b>🤖 AI & Workflow Automation</b></summary>
-<br/>
-
-![LLM Orchestration](https://img.shields.io/badge/LLM_Orchestration-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Agentic_AI-7400B8?style=for-the-badge&logo=probot&logoColor=white)
-![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-4B0082?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
-![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🐧 System, Infrastructure & DevOps</b></summary>
-<br/>
-
+### 🐧 **Infrastructure & System**
 ![Debian](https://img.shields.io/badge/Debian_Linux-A80033?style=for-the-badge&logo=debian&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</details>
 
 ---
 
