@@ -5,15 +5,15 @@
 
 📍 Trujillo, Perú 🇵🇪  
 
-[![Portafolio](https://img.shields.io/badge/🌐_Portafolio-crisman.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://crisman.dev)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Cristhian_Mantilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/cristhianmantilla)
+[![Portafolio](https://img.shields.io/badge/🌐_Portafolio-crisman.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mi-portafolio-crisman.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Cristhian_Mantilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/crismandev)
 [![Email](https://img.shields.io/badge/📧_Contacto-crisman.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crisman.dev@gmail.com)
 
 </div>
 
 ---
 
-## 🤖 Especialidad: IA & Automatización de Procesos
+##  Especialidad: IA & Automatización de Procesos
 
 <div align="center">
 
@@ -27,7 +27,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend & UI
 ![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -50,27 +50,27 @@
 
 ---
 
-## 🚀 Proyectos Destacados
+##  Proyectos Destacados
 
-### 🛡️ FavorApp — Sistema KYC & Identidad Digital
+###  FavorApp — Sistema KYC & Identidad Digital
 * **Problema:** Necesidad de validar identidad de usuarios reales y prevenir fraude con prueba de vida (*liveness test*) en un microservicio en Go.
 * **Solución:** Integración del flujo de verificación documental y facial mediante la API de Didit, acelerando la comprensión y despliegue del microservicio con IA Generativa.
 * **Resultado:** Prueba de concepto (PoC) funcional desplegada en servidor con Nginx/SSH e integrada exitosamente.
 * **Stack:** `Go` | `Nginx` | `Didit API` | `SSH` | `KYC`
 
-### 🍽️ SeaPOS — Sistema de Gestión para Restaurantes
+###  SeaPOS — Sistema de Gestión para Restaurantes
 * **Problema:** Operación de restaurantes ralentizada por el registro manual en papel.
 * **Solución:** Sistema web en tiempo real para administración de mesas, roles (mesero/admin) y control de inventario.
 * **Resultado:** Automatización del cierre de caja y eliminación de errores operativos manuales.
 * **Stack:** `React` | `Supabase` | `PostgreSQL` | `Tailwind CSS`
 
-### 🔌 Selector Dinámico WooCommerce — Plugin E-Commerce
+### 🔌Selector Dinámico WooCommerce — Plugin E-Commerce
 * **Problema:** El selector nativo de variaciones de WooCommerce afectaba la experiencia de compra y conversión.
 * **Solución:** Plugin en PHP que inyecta una interfaz interactiva construida en React + Vite.
 * **Resultado:** Experiencia de usuario (UX) fluida y aceleración del proceso de checkout.
 * **Stack:** `PHP` | `React` | `Vite` | `WooCommerce`
 
-### 🍔 Grill Master — Pedidos por WhatsApp
+###  Grill Master — Pedidos por WhatsApp
 * **Problema:** Pérdida de ventas por demoras en la atención telefónica y de mensajería.
 * **Solución:** Menú web interactivo que empaqueta y envía la orden estructurada directamente a la API de WhatsApp.
 * **Resultado:** Eliminación de fricción en la toma de pedidos y aumento de ventas por delivery.
@@ -78,7 +78,7 @@
 
 ---
 
-## 📊 Métricas de GitHub
+##  Métricas de GitHub
 
 <div align="center">
 
@@ -89,12 +89,12 @@
 
 ---
 
-## 📬 Contacto
+##  Contacto
 
 <div align="center">
 
-[![Portafolio](https://img.shields.io/badge/🌐_Website-crisman.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://crisman.dev)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Cristhian_Mantilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/cristhianmantilla)
-[![Email](https://img.shields.io/badge/📧_Email-crisman.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crisman.dev@gmail.com)
+[![Portafolio](https://img.shields.io/badge/🌐_Portafolio-crisman.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mi-portafolio-crisman.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Cristhian_Mantilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/crismandev)
+[![Email](https://img.shields.io/badge/📧_Contacto-crisman.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crisman.dev@gmail.com)
 
 </div>
