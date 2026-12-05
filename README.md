@@ -144,19 +144,26 @@ Sistemas reales y demos interactivas diseñadas para ayudar a restaurantes, farm
 
 ## Stack Tecnológico
 
+### Desarrollo Full Stack, Datos & Cloud
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Castro%2Cvite%2Ctailwind%2Cthreejs%2Cnodejs%2Cexpress%2Cgo%2Cphp%2Cjava%2Cspring%2Ccs%2Cdotnet%2Cangular%2Cfigma%2Cpostgres%2Csupabase%2Cfirebase%2Cmysql%2Cwordpress%2Cdocker%2Cgit%2Cgithubactions%2Cnetlify%2Cvercel&perline=10&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Castro%2Cvite%2Ctailwind%2Cthreejs%2Cnodejs%2Cexpress%2Cgo%2Cphp%2Cjava%2Cspring%2Ccs%2Cdotnet%2Cangular%2Cfigma%2Cpostgres%2Csupabase%2Cfirebase%2Cmysql%2Cwordpress%2Cdocker%2Cgit%2Cgithubactions%2Cnetlify%2Cvercel&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Castro%2Cvite%2Ctailwind%2Cthreejs%2Cnodejs%2Cexpress%2Cgo%2Cphp%2Cjava%2Cspring%2Ccs%2Cdotnet%2Cangular%2Cfigma%2Cpostgres%2Csupabase%2Cfirebase%2Cmysql%2Cwordpress%2Cdocker%2Cgit%2Cgithubactions%2Cnetlify%2Cvercel&perline=10&theme=dark" alt="Stack tecnológico de Cristhian Mantilla" />
+    <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Castro%2Cvite%2Ctailwind%2Cthreejs%2Cnodejs%2Cexpress%2Cgo%2Cphp%2Cjava%2Cspring%2Ccs%2Cdotnet%2Cangular%2Cfigma%2Cpostgres%2Csupabase%2Cfirebase%2Cmysql%2Cwordpress%2Cdocker%2Cgit%2Cgithubactions%2Cnetlify%2Cvercel&perline=10&theme=dark" alt="Stack Full Stack de Cristhian Mantilla" />
+  </picture>
+</div>
+
+### IA, Orquestación, Arquitecturas RAG & Diseño
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ai-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/ai-stack-light.svg" />
+    <img src="assets/ai-stack-dark.svg" alt="Gemini, Claude, Grokbot, Cherry Studio, MCP, Arquitecturas RAG, Google Stitch, Canva, Pomelli y WhatsApp API" width="100%" />
   </picture>
 
   <br /><br />
 
-  ![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-6D28D9?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
-  ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-  ![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-  ![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+  ![Arquitecturas RAG](https://img.shields.io/badge/Arquitecturas_RAG-0D9488?style=for-the-badge&logo=database&logoColor=white)
   ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
   ![SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
   ![Linux](https://img.shields.io/badge/Linux_%2F_CLI-18181B?style=for-the-badge&logo=linux&logoColor=FCC624)
