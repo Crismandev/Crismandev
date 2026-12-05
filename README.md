@@ -146,10 +146,20 @@ Sistemas reales y demos interactivas diseñadas para ayudar a restaurantes, farm
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,astro,ts,tailwind,nodejs,java,spring,cs,dotnet,postgres,supabase,mysql,firebase,docker,wordpress,netlify,vercel&perline=9&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,astro,ts,tailwind,nodejs,java,spring,cs,dotnet,postgres,supabase,mysql,firebase,docker,wordpress,netlify,vercel&perline=9&theme=light" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,astro,ts,tailwind,nodejs,java,spring,cs,dotnet,postgres,supabase,mysql,firebase,docker,wordpress,netlify,vercel&perline=9&theme=dark" alt="Stack tecnológico de Cristhian Mantilla" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,vite,tailwind,threejs,nodejs,express,go,php,java,spring,cs,dotnet,angular,figma,postgres,supabase,firebase,mysql,wordpress,docker,git,githubactions,netlify,vercel&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,vite,tailwind,threejs,nodejs,express,go,php,java,spring,cs,dotnet,angular,figma,postgres,supabase,firebase,mysql,wordpress,docker,git,githubactions,netlify,vercel&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,vite,tailwind,threejs,nodejs,express,go,php,java,spring,cs,dotnet,angular,figma,postgres,supabase,firebase,mysql,wordpress,docker,git,githubactions,netlify,vercel&perline=10&theme=dark" alt="Stack tecnológico de Cristhian Mantilla" />
   </picture>
+
+  <br /><br />
+
+  ![MCP Protocol](https://img.shields.io/badge/MCP_Protocol-6D28D9?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
+  ![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+  ![Claude AI](https://img.shields.io/badge/Claude_AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+  ![WhatsApp API](https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+  ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+  ![SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+  ![Linux](https://img.shields.io/badge/Linux_%2F_CLI-18181B?style=for-the-badge&logo=linux&logoColor=FCC624)
 </div>
 
 ---
