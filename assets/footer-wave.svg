@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Pixelia Web Wave">
+  <defs>
+    <linearGradient id="wave-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7E22CE" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="wave-2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#2DD4BF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.35" />
+    </linearGradient>
+    <clipPath id="wave-clip">
+      <rect x="0" y="0" width="1200" height="110" rx="16" />
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes drift-a {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-600px); }
+    }
+    @keyframes drift-b {
+      0% { transform: translateX(-600px); }
+      100% { transform: translateX(0); }
+    }
+    .w1 { animation: drift-a 9s linear infinite; }
+    .w2 { animation: drift-b 13s linear infinite; }
+  </style>
+  <g clip-path="url(#wave-clip)">
+    <path class="w2" fill="url(#wave-2)" d="M0,58 C150,18 300,98 600,58 C900,18 1050,98 1200,58 C1500,18 1650,98 1800,58 L1800,110 L0,110 Z" />
+    <path class="w1" fill="url(#wave-1)" d="M0,66 C200,26 400,104 600,66 C800,26 1000,104 1200,66 C1400,26 1600,104 1800,66 L1800,110 L0,110 Z" />
+  </g>
+</svg>
