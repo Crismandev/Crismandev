@@ -1,100 +1,58 @@
 <div align="center">
 
-# Cristhian Mantilla
-### **AI-Enhanced Full Stack Developer | AI Ecosystem Orchestrator**
+# Cristhian Mantilla · Pixelia Web
+### **Desarrollador Full Stack & Automatización con IA · Soluciones Web y Sistemas a Medida**
 
-📍 Trujillo, Perú 🇵🇪  
+📍 Trujillo, Perú 🇵🇪 · Atención 100 % online para negocios y PyMEs
 
-[![Portafolio](https://img.shields.io/badge/🌐_Portafolio-crisman.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mi-portafolio-crisman.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Cristhian_Mantilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/crismandev)
-[![Email](https://img.shields.io/badge/📧_Contacto-crisman.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crisman.dev@gmail.com)
-
-</div>
-
----
-
-##  Especialidad: IA & Automatización de Procesos
-
-<div align="center">
-
-![Model Context Protocol](https://img.shields.io/badge/MCP_Protocol-4B0082?style=for-the-badge&logo=diagramsdotnet&logoColor=white)
-![AI Agents](https://img.shields.io/badge/Agentic_AI_%26_Agents-7400B8?style=for-the-badge&logo=probot&logoColor=white)
-![RAG Pipelines](https://img.shields.io/badge/RAG_Pipelines-008080?style=for-the-badge&logo=database&logoColor=white)
-![LLM Orchestration](https://img.shields.io/badge/LLM_Orchestration-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-![API Integration](https://img.shields.io/badge/API_Integration-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+[![Pixelia Web](https://img.shields.io/badge/Pixelia_Web-Sitio_y_Demos-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7)](https://pixeliaweb.netlify.app/#inicio)
+[![Portafolio](https://img.shields.io/badge/Portafolio-Crisman.dev-1E293B?style=for-the-badge&logo=react&logoColor=61DAFB)](https://mi-portafolio-crisman.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Cristhian_Mantilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/crismandev/)
+[![Contacto](https://img.shields.io/badge/Email-crisman.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crisman.dev@gmail.com)
 
 </div>
 
 ---
 
-##  Tech Stack
+## ¿Qué construyo en [Pixelia Web](https://pixeliaweb.netlify.app/#inicio)?
 
-### Frontend & UI
-![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+Ayudo a restaurantes, farmacias, hoteles, clínicas y negocios locales a **vender más y ordenar su operación** con software rápido, moderno y listo para usar desde el celular:
 
-### Backend & Bases de Datos
-![Go](https://img.shields.io/badge/Go_(Golang)-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-
-### Infraestructura & Sistema
-![Debian](https://img.shields.io/badge/Debian_Linux-A80033?style=for-the-badge&logo=debian&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+- **Sistemas de Gestión & POS a Medida:** puntos de venta para restaurantes, ERP/CRM de inventario y facturación, gestión hotelera.
+- **Páginas Web & Cartas Digitales de Conversión:** landings rápidas *mobile-first* conectadas directamente a WhatsApp.
+- **Automatización con IA:** bots de atención y pedidos por WhatsApp que responden la carta, precios y reservas al instante.
+- **E-Commerce & Productos Interactivos:** componentes reactivos para WooCommerce y aplicaciones web Full Stack.
 
 ---
 
-##  Proyectos Destacados
+## Proyectos y Demos Destacadas
 
-###  FavorApp — Sistema KYC & Identidad Digital
-* **Problema:** Necesidad de validar identidad de usuarios reales y prevenir fraude con prueba de vida (*liveness test*) en un microservicio en Go.
-* **Solución:** Integración del flujo de verificación documental y facial mediante la API de Didit, acelerando la comprensión y despliegue del microservicio con IA Generativa.
-* **Resultado:** Prueba de concepto (PoC) funcional desplegada en servidor con Nginx/SSH e integrada exitosamente.
-* **Stack:** `Go` | `Nginx` | `Didit API` | `SSH` | `KYC`
+| Proyecto | Rubro / Servicio Pixelia | Stack Principal | Demo en Vivo |
+|---|---|---|---|
+| [**POS El Puerto**](https://github.com/Crismandev/CRM-CEVICHERIA) | Sistema POS, mesas, inventario y facturación UBL 2.1 | React 19 · TypeScript · Spring Boot · SQL Server | [Ver app](https://cevicheria-pos.vercel.app) · [Demos](https://pixeliaweb.netlify.app/#demos) |
+| [**MediGlobal ERP + CRM**](https://github.com/Crismandev/mediglobal) | ERP + CRM para farmacias (IGV, lotes, stock crítico) | ASP.NET Core MVC · SQL Server · Docker | [Probar demo](https://pixeliaweb.netlify.app/demo/erp) |
+| [**Grill Master**](https://github.com/Crismandev/Sistema_Venta-Restaurant) | Carta digital con carrito y pedidos por WhatsApp | Astro 7 · Preact · TypeScript · Tailwind v4 | [Ver web](https://grillmasterweb.netlify.app/) |
+| [**Hotel Miyabi**](https://github.com/Crismandev/miyabi) | Plataforma de gestión hotelera y reservas | Spring Boot 3 · Angular 18 · MySQL · Chart.js | [Solicitar demo](https://pixeliaweb.netlify.app/#demos) |
+| [**Multi Selector Dinámico**](https://github.com/Crismandev/multi-selector-din-mico) | Configurador de variantes Data-Driven para WooCommerce | React 18 · Tailwind CSS · Vite · JSON Schema | [Probar demo](https://selector-react-cvsmotion.netlify.app/) |
+| [**Marie Salón & Spa**](https://github.com/Crismandev/marie-salon) | Landing page SEO local con reservas por WhatsApp | HTML5 · Tailwind CSS · WhatsApp CTA · Netlify | [Ver web](https://mariesalon.netlify.app/) |
+| [**Nodos**](https://github.com/Crismandev/no-dos) | Base de conocimiento con `[[wikilinks]]` y mapa 3D WebGL | Astro 7 · React 19 · Three.js · TypeScript | *Demo web próxima* |
+| [**Mundial Live (Sticker Swap)**](https://github.com/Crismandev/sticker-swap) | App interactiva de seguimiento de coleccionables | Next.js 16 · React 19 · Supabase · Tailwind v4 | [Probar app](https://sticker-swap-rosy.vercel.app) |
 
-###  SeaPOS — Sistema de Gestión para Restaurantes
-* **Problema:** Operación de restaurantes ralentizada por el registro manual en papel.
-* **Solución:** Sistema web en tiempo real para administración de mesas, roles (mesero/admin) y control de inventario.
-* **Resultado:** Automatización del cierre de caja y eliminación de errores operativos manuales.
-* **Stack:** `React` | `Supabase` | `PostgreSQL` | `Tailwind CSS`
-
-### 🔌Selector Dinámico WooCommerce — Plugin E-Commerce
-* **Problema:** El selector nativo de variaciones de WooCommerce afectaba la experiencia de compra y conversión.
-* **Solución:** Plugin en PHP que inyecta una interfaz interactiva construida en React + Vite.
-* **Resultado:** Experiencia de usuario (UX) fluida y aceleración del proceso de checkout.
-* **Stack:** `PHP` | `React` | `Vite` | `WooCommerce`
-
-###  Grill Master — Pedidos por WhatsApp
-* **Problema:** Pérdida de ventas por demoras en la atención telefónica y de mensajería.
-* **Solución:** Menú web interactivo que empaqueta y envía la orden estructurada directamente a la API de WhatsApp.
-* **Resultado:** Eliminación de fricción en la toma de pedidos y aumento de ventas por delivery.
-* **Stack:** `JavaScript` | `WhatsApp API` | `CSS3`
+> **Otras demos activas de Pixelia Web:** [Bot de WhatsApp para Restaurante (Tambo Alcanfor)](https://pixelia-demo-bot-restaurante.netlify.app/) · [Padani's — Pedidos Web](https://www.padanis.com/) · [Ver todas las demos →](https://pixeliaweb.netlify.app/#demos)
 
 ---
 
-##  Métricas de GitHub
+## Stack Tecnológico
+
+**Frontend & Producto:** React 19 · Next.js · Astro · TypeScript · Tailwind CSS · Three.js / WebGL · WordPress / WooCommerce  
+**Backend & Datos:** Node.js · Java (Spring Boot) · C# (.NET) · PostgreSQL · Supabase · Firebase · SQL Server · MySQL  
+**IA, Automatización & Cloud:** Orquestación de Agentes IA · MCP · Google Gemini / Claude · WhatsApp · Docker · Netlify · Vercel
+
+---
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Crismandev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Crismandev&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top Languages" />
-
-</div>
-
----
-
-##  Contacto
-
-<div align="center">
-
-[![Portafolio](https://img.shields.io/badge/🌐_Portafolio-crisman.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mi-portafolio-crisman.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Cristhian_Mantilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/crismandev)
-[![Email](https://img.shields.io/badge/📧_Contacto-crisman.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:crisman.dev@gmail.com)
+**¿Quieres digitalizar tu negocio, automatizar pedidos o lanzar un sistema a medida?**  
+👉 [Explora las demos en Pixelia Web](https://pixeliaweb.netlify.app/#demos) · ✉️ [crisman.dev@gmail.com](mailto:crisman.dev@gmail.com) · 📸 [@web.pixelia](https://www.instagram.com/web.pixelia)
 
 </div>
