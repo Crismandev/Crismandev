@@ -146,9 +146,9 @@ Sistemas reales y demos interactivas diseñadas para ayudar a restaurantes, farm
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,vite,tailwind,threejs,nodejs,express,go,php,java,spring,cs,dotnet,angular,figma,postgres,supabase,firebase,mysql,wordpress,docker,git,githubactions,netlify,vercel&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,vite,tailwind,threejs,nodejs,express,go,php,java,spring,cs,dotnet,angular,figma,postgres,supabase,firebase,mysql,wordpress,docker,git,githubactions,netlify,vercel&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,vite,tailwind,threejs,nodejs,express,go,php,java,spring,cs,dotnet,angular,figma,postgres,supabase,firebase,mysql,wordpress,docker,git,githubactions,netlify,vercel&perline=10&theme=dark" alt="Stack tecnológico de Cristhian Mantilla" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Castro%2Cvite%2Ctailwind%2Cthreejs%2Cnodejs%2Cexpress%2Cgo%2Cphp%2Cjava%2Cspring%2Ccs%2Cdotnet%2Cangular%2Cfigma%2Cpostgres%2Csupabase%2Cfirebase%2Cmysql%2Cwordpress%2Cdocker%2Cgit%2Cgithubactions%2Cnetlify%2Cvercel&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Castro%2Cvite%2Ctailwind%2Cthreejs%2Cnodejs%2Cexpress%2Cgo%2Cphp%2Cjava%2Cspring%2Ccs%2Cdotnet%2Cangular%2Cfigma%2Cpostgres%2Csupabase%2Cfirebase%2Cmysql%2Cwordpress%2Cdocker%2Cgit%2Cgithubactions%2Cnetlify%2Cvercel&perline=10&theme=light" />
+    <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cts%2Creact%2Cnextjs%2Castro%2Cvite%2Ctailwind%2Cthreejs%2Cnodejs%2Cexpress%2Cgo%2Cphp%2Cjava%2Cspring%2Ccs%2Cdotnet%2Cangular%2Cfigma%2Cpostgres%2Csupabase%2Cfirebase%2Cmysql%2Cwordpress%2Cdocker%2Cgit%2Cgithubactions%2Cnetlify%2Cvercel&perline=10&theme=dark" alt="Stack tecnológico de Cristhian Mantilla" />
   </picture>
 
   <br /><br />
