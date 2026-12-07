@@ -56,7 +56,7 @@
     <circle class="pulse-end" cx="15" cy="12" r="4.5" fill="#2DD4BF" fill-opacity="0.4"/>
     <circle cx="15" cy="12" r="3" fill="#2DD4BF"/>
     <text x="27" y="16" class="f-mono" font-size="10.5" font-weight="600" fill="#0F766E" letter-spacing="0.9">ACTIVIDAD DE INGENIERÍA · LIVE</text>
-    <text x="1128" y="16" text-anchor="end" class="f-mono" font-size="11" fill="#94A3B8">Actualizado: 06 dic 2026 · GitHub GraphQL</text>
+    <text x="1128" y="16" text-anchor="end" class="f-mono" font-size="11" fill="#94A3B8">Actualizado: 07 dic 2026 · GitHub GraphQL</text>
   </g>
 
   <!-- Left Panel: Contribution Rhythm & KPIs -->
@@ -65,13 +65,13 @@
   <!-- 3 KPI Stats inside Left Panel -->
   <g transform="translate(64, 96)">
     <text x="0" y="0" class="f-mono" font-size="10.5" fill="#475569" letter-spacing="0.6">CONTRIBUCIONES (12M)</text>
-    <text x="0" y="26" class="f-sans" font-size="24" font-weight="800" fill="#0F172A">79</text>
+    <text x="0" y="26" class="f-sans" font-size="24" font-weight="800" fill="#0F172A">82</text>
 
     <text x="210" y="0" class="f-mono" font-size="10.5" fill="#475569" letter-spacing="0.6">ÚLTIMOS 30 DÍAS</text>
-    <text x="210" y="26" class="f-sans" font-size="24" font-weight="800" fill="#2DD4BF">+17</text>
+    <text x="210" y="26" class="f-sans" font-size="24" font-weight="800" fill="#2DD4BF">+20</text>
 
     <text x="415" y="0" class="f-mono" font-size="10.5" fill="#475569" letter-spacing="0.6">PROYECTOS EN VITRINA</text>
-    <text x="415" y="26" class="f-sans" font-size="24" font-weight="800" fill="#C084FC">8</text>
+    <text x="415" y="26" class="f-sans" font-size="24" font-weight="800" fill="#C084FC">9</text>
   </g>
 
   <!-- Subtle Horizontal Chart Gridlines -->
@@ -82,9 +82,9 @@
   </g>
 
   <!-- Area + Animated Curve -->
-  <path d="M 68.0 248.0 C 88.8 248.0, 88.8 248.0, 109.6 248.0 C 130.4 248.0, 130.4 248.0, 151.2 248.0 C 172.0 248.0, 172.0 248.0, 192.8 248.0 C 213.6 248.0, 213.6 248.0, 234.4 248.0 C 255.2 248.0, 255.2 248.0, 276.0 248.0 C 296.8 248.0, 296.8 248.0, 317.6 248.0 C 338.4 248.0, 338.4 248.0, 359.2 248.0 C 380.0 248.0, 380.0 242.7, 400.8 242.7 C 421.6 242.7, 421.6 248.0, 442.4 248.0 C 463.2 248.0, 463.2 232.1, 484.0 232.1 C 504.8 232.1, 504.8 248.0, 525.6 248.0 C 546.4 248.0, 546.4 248.0, 567.2 248.0 C 588.0 248.0, 588.0 248.0, 608.8 248.0 C 629.6 248.0, 629.6 158.0, 650.4 158.0 C 671.2 158.0, 671.2 248.0, 692.0 248.0 L 692.0 248.0 L 68.0 248.0 Z" fill="url(#area-grad-light)"/>
-  <path class="curve-anim" d="M 68.0 248.0 C 88.8 248.0, 88.8 248.0, 109.6 248.0 C 130.4 248.0, 130.4 248.0, 151.2 248.0 C 172.0 248.0, 172.0 248.0, 192.8 248.0 C 213.6 248.0, 213.6 248.0, 234.4 248.0 C 255.2 248.0, 255.2 248.0, 276.0 248.0 C 296.8 248.0, 296.8 248.0, 317.6 248.0 C 338.4 248.0, 338.4 248.0, 359.2 248.0 C 380.0 248.0, 380.0 242.7, 400.8 242.7 C 421.6 242.7, 421.6 248.0, 442.4 248.0 C 463.2 248.0, 463.2 232.1, 484.0 232.1 C 504.8 232.1, 504.8 248.0, 525.6 248.0 C 546.4 248.0, 546.4 248.0, 567.2 248.0 C 588.0 248.0, 588.0 248.0, 608.8 248.0 C 629.6 248.0, 629.6 158.0, 650.4 158.0 C 671.2 158.0, 671.2 248.0, 692.0 248.0" fill="none" stroke="url(#line-grad-light)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="400.8" cy="242.7" r="3" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="484.0" cy="232.1" r="3" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="650.4" cy="158.0" r="3" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.5"/><circle class="pulse-end" cx="692.0" cy="248.0" r="7" fill="#2DD4BF" fill-opacity="0.35"/><circle cx="692.0" cy="248.0" r="4" fill="#2DD4BF" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M 68.0 248.0 C 88.8 248.0, 88.8 248.0, 109.6 248.0 C 130.4 248.0, 130.4 248.0, 151.2 248.0 C 172.0 248.0, 172.0 248.0, 192.8 248.0 C 213.6 248.0, 213.6 248.0, 234.4 248.0 C 255.2 248.0, 255.2 248.0, 276.0 248.0 C 296.8 248.0, 296.8 248.0, 317.6 248.0 C 338.4 248.0, 338.4 248.0, 359.2 248.0 C 380.0 248.0, 380.0 242.7, 400.8 242.7 C 421.6 242.7, 421.6 248.0, 442.4 248.0 C 463.2 248.0, 463.2 232.1, 484.0 232.1 C 504.8 232.1, 504.8 248.0, 525.6 248.0 C 546.4 248.0, 546.4 248.0, 567.2 248.0 C 588.0 248.0, 588.0 248.0, 608.8 248.0 C 629.6 248.0, 629.6 158.0, 650.4 158.0 C 671.2 158.0, 671.2 232.1, 692.0 232.1 L 692.0 248.0 L 68.0 248.0 Z" fill="url(#area-grad-light)"/>
+  <path class="curve-anim" d="M 68.0 248.0 C 88.8 248.0, 88.8 248.0, 109.6 248.0 C 130.4 248.0, 130.4 248.0, 151.2 248.0 C 172.0 248.0, 172.0 248.0, 192.8 248.0 C 213.6 248.0, 213.6 248.0, 234.4 248.0 C 255.2 248.0, 255.2 248.0, 276.0 248.0 C 296.8 248.0, 296.8 248.0, 317.6 248.0 C 338.4 248.0, 338.4 248.0, 359.2 248.0 C 380.0 248.0, 380.0 242.7, 400.8 242.7 C 421.6 242.7, 421.6 248.0, 442.4 248.0 C 463.2 248.0, 463.2 232.1, 484.0 232.1 C 504.8 232.1, 504.8 248.0, 525.6 248.0 C 546.4 248.0, 546.4 248.0, 567.2 248.0 C 588.0 248.0, 588.0 248.0, 608.8 248.0 C 629.6 248.0, 629.6 158.0, 650.4 158.0 C 671.2 158.0, 671.2 232.1, 692.0 232.1" fill="none" stroke="url(#line-grad-light)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="400.8" cy="242.7" r="3" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="484.0" cy="232.1" r="3" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.5"/><circle cx="650.4" cy="158.0" r="3" fill="#C084FC" stroke="#FFFFFF" stroke-width="1.5"/><circle class="pulse-end" cx="692.0" cy="232.1" r="7" fill="#2DD4BF" fill-opacity="0.35"/><circle cx="692.0" cy="232.1" r="4" fill="#2DD4BF" stroke="#FFFFFF" stroke-width="2"/>
 
   <text x="64" y="264" class="f-mono" font-size="10" fill="#94A3B8">Hace 16 semanas</text>
   <text x="696" y="264" text-anchor="end" class="f-mono" font-size="10" fill="#94A3B8">Semana actual</text>
@@ -96,9 +96,9 @@
 
   <!-- Segmented Progress Bar -->
   <g clip-path="url(#bar-clip-light)">
-    <rect x="772.0" y="126.0" width="127.8" height="12.0" fill="#3178c6"/><rect x="899.8" y="126.0" width="84.0" height="12.0" fill="#e34c26"/><rect x="983.9" y="126.0" width="49.1" height="12.0" fill="#b07219"/><rect x="1033.0" y="126.0" width="31.4" height="12.0" fill="#663399"/><rect x="1064.4" y="126.0" width="28.6" height="12.0" fill="#f1e05a"/><rect x="1093.0" y="126.0" width="43.0" height="12.0" fill="#64748B"/>
+    <rect x="772.0" y="126.0" width="127.0" height="12.0" fill="#3178c6"/><rect x="899.0" y="126.0" width="83.5" height="12.0" fill="#e34c26"/><rect x="982.5" y="126.0" width="48.8" height="12.0" fill="#b07219"/><rect x="1031.3" y="126.0" width="31.2" height="12.0" fill="#663399"/><rect x="1062.5" y="126.0" width="28.4" height="12.0" fill="#f1e05a"/><rect x="1090.9" y="126.0" width="45.1" height="12.0" fill="#64748B"/>
   </g>
 
   <!-- Language Legend -->
-  <g transform="translate(772, 166)"><circle cx="5" cy="-4" r="4.5" fill="#3178c6"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">TypeScript</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">35.1%</text></g><g transform="translate(960, 166)"><circle cx="5" cy="-4" r="4.5" fill="#e34c26"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">HTML</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">23.1%</text></g><g transform="translate(772, 198)"><circle cx="5" cy="-4" r="4.5" fill="#b07219"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">Java</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">13.5%</text></g><g transform="translate(960, 198)"><circle cx="5" cy="-4" r="4.5" fill="#663399"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">CSS</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">8.6%</text></g><g transform="translate(772, 230)"><circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">JavaScript</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">7.9%</text></g><g transform="translate(960, 230)"><circle cx="5" cy="-4" r="4.5" fill="#64748B"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">Otros</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">11.8%</text></g>
+  <g transform="translate(772, 166)"><circle cx="5" cy="-4" r="4.5" fill="#3178c6"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">TypeScript</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">34.9%</text></g><g transform="translate(960, 166)"><circle cx="5" cy="-4" r="4.5" fill="#e34c26"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">HTML</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">22.9%</text></g><g transform="translate(772, 198)"><circle cx="5" cy="-4" r="4.5" fill="#b07219"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">Java</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">13.4%</text></g><g transform="translate(960, 198)"><circle cx="5" cy="-4" r="4.5" fill="#663399"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">CSS</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">8.6%</text></g><g transform="translate(772, 230)"><circle cx="5" cy="-4" r="4.5" fill="#f1e05a"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">JavaScript</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">7.8%</text></g><g transform="translate(960, 230)"><circle cx="5" cy="-4" r="4.5" fill="#64748B"/><text x="17" y="0" class="f-sans" font-size="13" font-weight="600" fill="#0F172A">Otros</text><text x="172" y="0" text-anchor="end" class="f-mono" font-size="12.5" fill="#475569">12.4%</text></g>
 </svg>
