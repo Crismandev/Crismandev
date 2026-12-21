@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Servicios de Pixelia Web — Bento Grid">
+  <defs>
+    <linearGradient id="bg-bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="accent-1l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="accent-2l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <linearGradient id="accent-3l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DB2777"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="accent-4l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .f-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Arial, sans-serif; }
+    .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    @keyframes pulse-bar {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .glow-dot { animation: pulse-bar 3.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="588" height="145" rx="18" fill="url(#bg-bl)" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="url(#accent-1l)"/>
+    <rect x="34" y="34" width="24" height="16" rx="3" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <line x1="40" y1="56" x2="52" y2="56" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="84" y="42" class="f-mono" font-size="10.5" font-weight="600" fill="#7E22CE" letter-spacing="1">01 · SOFTWARE A MEDIDA</text>
+    <text x="84" y="65" class="f-sans" font-size="20" font-weight="700" fill="#0F172A">Sistemas de Gestión, POS &amp; ERP</text>
+    <text x="24" y="100" class="f-sans" font-size="14" fill="#475569">Control de mesas, comandas, caja, stock crítico, vencimientos y facturación</text>
+    <text x="24" y="121" class="f-sans" font-size="14" fill="#475569">electrónica UBL 2.1 para restaurantes, farmacias y hoteles.</text>
+    <circle class="glow-dot" cx="564" cy="28" r="4" fill="#9333EA"/>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(610, 0)">
+    <rect x="1" y="1" width="588" height="145" rx="18" fill="url(#bg-bl)" stroke="#14B8A6" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="url(#accent-2l)"/>
+    <rect x="35" y="33" width="22" height="26" rx="4" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <line x1="42" y1="53" x2="50" y2="53" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="84" y="42" class="f-mono" font-size="10.5" font-weight="600" fill="#0F766E" letter-spacing="1">02 · CONVERSIÓN MÓVIL</text>
+    <text x="84" y="65" class="f-sans" font-size="20" font-weight="700" fill="#0F172A">Webs &amp; Cartas Digitales WhatsApp</text>
+    <text x="24" y="100" class="f-sans" font-size="14" fill="#475569">Sitios ultrarrápidos mobile-first con SEO local, carrito interactivo y envío</text>
+    <text x="24" y="121" class="f-sans" font-size="14" fill="#475569">de pedidos o reservas estructuradas directo al WhatsApp del negocio.</text>
+    <circle class="glow-dot" cx="564" cy="28" r="4" fill="#0D9488"/>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(0, 163)">
+    <rect x="1" y="1" width="588" height="145" rx="18" fill="url(#bg-bl)" stroke="#EC4899" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="url(#accent-3l)"/>
+    <path d="M46 34 L48.8 41.2 L56 44 L48.8 46.8 L46 54 L43.2 46.8 L36 44 L43.2 41.2 Z" fill="#FFFFFF"/>
+    <text x="84" y="42" class="f-mono" font-size="10.5" font-weight="600" fill="#BE185D" letter-spacing="1">03 · INTELIGENCIA ARTIFICIAL</text>
+    <text x="84" y="65" class="f-sans" font-size="20" font-weight="700" fill="#0F172A">Bots WhatsApp, MCP &amp; Arquitecturas RAG</text>
+    <text x="24" y="100" class="f-sans" font-size="14" fill="#475569">Asistentes entrenados con tu catálogo que responden precios, horarios y</text>
+    <text x="24" y="121" class="f-sans" font-size="14" fill="#475569">toman pedidos 24/7 usando Gemini, Claude, Cherry Studio y pipelines RAG.</text>
+    <circle class="glow-dot" cx="564" cy="28" r="4" fill="#DB2777"/>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(610, 163)">
+    <rect x="1" y="1" width="588" height="145" rx="18" fill="url(#bg-bl)" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.2"/>
+    <rect x="24" y="24" width="44" height="44" rx="12" fill="url(#accent-4l)"/>
+    <path d="M35 38 H55 L52 51 H38 Z" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="40" cy="56" r="2" fill="#FFFFFF"/>
+    <circle cx="50" cy="56" r="2" fill="#FFFFFF"/>
+    <text x="84" y="42" class="f-mono" font-size="10.5" font-weight="600" fill="#1D4ED8" letter-spacing="1">04 · E-COMMERCE &amp; PRODUCTO</text>
+    <text x="84" y="65" class="f-sans" font-size="20" font-weight="700" fill="#0F172A">Plugins WooCommerce &amp; Apps Full Stack</text>
+    <text x="24" y="100" class="f-sans" font-size="14" fill="#475569">Configuradores dinámicos React para WordPress/WooCommerce y plataformas</text>
+    <text x="24" y="121" class="f-sans" font-size="14" fill="#475569">web escalables en Next.js, Astro, Supabase y despliegue en la nube.</text>
+    <circle class="glow-dot" cx="564" cy="28" r="4" fill="#2563EB"/>
+  </g>
+</svg>
